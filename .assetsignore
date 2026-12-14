@@ -1,0 +1,8 @@
+.git/
+.gitignore
+.github/
+wrangler.jsonc
+.assetsignore
+README.md
+DEPLOY-CLOUDFLARE.md
+node_modules/
