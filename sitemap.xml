@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://homelabi.dev/</loc></url>
+  <url><loc>https://homelabi.dev/projects/active-directory.html</loc></url>
+  <url><loc>https://homelabi.dev/projects/automation.html</loc></url>
+  <url><loc>https://homelabi.dev/projects/cloudflare.html</loc></url>
+  <url><loc>https://homelabi.dev/projects/dns-dhcp.html</loc></url>
+  <url><loc>https://homelabi.dev/projects/endpoint-telemetry.html</loc></url>
+  <url><loc>https://homelabi.dev/projects/fog.html</loc></url>
+  <url><loc>https://homelabi.dev/projects/fortigate.html</loc></url>
+  <url><loc>https://homelabi.dev/projects/fortinet-management.html</loc></url>
+  <url><loc>https://homelabi.dev/projects/glpi.html</loc></url>
+  <url><loc>https://homelabi.dev/projects/integration-automation.html</loc></url>
+  <url><loc>https://homelabi.dev/projects/netbird.html</loc></url>
+  <url><loc>https://homelabi.dev/projects/service-desk-dashboard.html</loc></url>
+  <url><loc>https://homelabi.dev/projects/tactical-rmm.html</loc></url>
+  <url><loc>https://homelabi.dev/projects/unifi.html</loc></url>
+  <url><loc>https://homelabi.dev/projects/virtualization.html</loc></url>
+  <url><loc>https://homelabi.dev/projects/wazuh.html</loc></url>
+  <url><loc>https://homelabi.dev/projects/zabbix-grafana.html</loc></url>
+</urlset>
